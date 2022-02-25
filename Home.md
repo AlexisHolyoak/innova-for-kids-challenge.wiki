@@ -1,0 +1,12 @@
+Welcome to the innova-for-kids-challenge wiki!
+
+# Cronología del proyecto.
+
+## 25/02/2022
+Se encontró que la tecnología si bien ha estado avanzando en el desarrollo de realidad virtual multiplataforma, esta aun no esta disponible para ser puesta a prueba e intentar usarla en el tiempo que se tiene previsto para la hackaton puede incurrir en un riesgo al probar las funcionalidad.
+Uno de los principales impedimentos que se encontró fue que el componente WebView de Android no soporta XR.
+Otra de las dificultades, fue la integración de las herramientas, AWS Amplify y Babylon.js esta aun en su fase inicial de integración de hecho la noticia fue lanzada en Febrero 21, 2022. Por otro lado Babylon js aun se encuentra en su etapa alfa para su propuesta multiplataforma denominada [Babylon Native](https://github.com/BabylonJS/BabylonNative), que va de la mano del paquete [Babylon React Native](https://www.babylonjs.com/reactnative/)
+Aun así, se ha visualizado una posible arquitectura futura, que en mi opinión será lo que se utilice para el desarrollo de realidad virtual webVR multiplataforma.
+![image](https://user-images.githubusercontent.com/21972563/155755036-ab133a67-8197-458e-91cc-d49012ae94b9.png)
+
+Debido a lo recalcado se ha propuesto utilizar Realidad Aumentada en ves de Realidad Virtual. Esto no solo permitirá facilitar el desarrollo, sino que también incrementara el alcance ya que el publico objetivo solo necesitara un celular y no el complemento de lentes de realidad virtual. Haciendolo más sano.
