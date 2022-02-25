@@ -13,3 +13,5 @@ Aun así, se ha visualizado una posible arquitectura futura, que en mi opinión 
 Debido a lo recalcado se ha propuesto utilizar Realidad Aumentada en ves de Realidad Virtual. Esto no solo permitirá facilitar el desarrollo, sino que también incrementara el alcance ya que el publico objetivo solo necesitara un celular y no el complemento de lentes de realidad virtual. Haciendolo más sano.
 
 Se utilizara el [proyecto base](https://github.com/aws-samples/amazon-sumerian-arkit-starter-app) y la guia de creación de realidad aumentada con sumerian y android, en donde se encuentra tiene los siguientes [dispositivos compatibles](https://developers.google.com/ar/devices).
+
+La prueba de concepto con realidad aumentada usando Amazon Sumerian y Android fue un exito. El aplicativo de prueba permite funcionalidades como habla y gestos, modelos personalizados, interacción de usuario y mensajes, asi como tambien animación. en tal sentido se procede a actualizar las tecnologías planteadas para poder proporcionar realidad aumentada en vez de realidad virtual.
