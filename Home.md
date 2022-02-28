@@ -17,4 +17,4 @@ Se utilizara el [proyecto base](https://github.com/aws-samples/amazon-sumerian-a
 La prueba de concepto con realidad aumentada usando Amazon Sumerian y Android fue un exito. El aplicativo de prueba permite funcionalidades como habla y gestos, modelos personalizados, interacción de usuario y mensajes, asi como tambien animación. en tal sentido se procede a actualizar las tecnologías planteadas para poder proporcionar realidad aumentada en vez de realidad virtual.
 
 ## 28/02/2022
-Se continua con la redacción de los elementos del Design Thinking
+Se completa la redacción de los elementos del Design Thinking y se procede a definir la Idea en el formato de la hackaton para poder empezar nuestra participación.
