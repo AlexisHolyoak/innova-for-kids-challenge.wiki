@@ -79,6 +79,9 @@ Dado que en el Perú el porcentaje de niños con Anemia es muy alta, se puede pr
 * La doctora responde a tus preguntas sobre la alimentación saludable para combatir la anemia.
 * La doctora te felicita en base a tu conocimiento sobre la anemia.
 
+### ¿Qué funciones y experiencias deberían ser validadas primero?
+La doctora de realidad aumentada debe poderse reposicionar y mirar a la persona que sostiene el dispositivo móvil y debe poder hablar después de un activador.
+
 ## Referencias
 
 [1] [HealthyChildren](https://www.healthychildren.org/Spanish/health-issues/conditions/chronic/Paginas/anemia-and-your-child.aspx#:~:text=La%20anemia%20es%20una%20enfermedad,sienta%20irritable%2C%20cansado%20o%20d%C3%A9bil.)
