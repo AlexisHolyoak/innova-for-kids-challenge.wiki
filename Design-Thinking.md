@@ -28,10 +28,26 @@ En el Perú, la visitas de seguimiento en el hogar son muy difíciles de consegu
 * Seguimiento del tratamiento de la anemia,
 * Información alimentación saludable basada en hierro.
 
-¿Qué lo impulsa?
+### ¿Qué lo impulsa?
 La recuperación del estado anémico del niño y una forma de apoyo de los padres para informar a su niño mediante un juego.
 
+## LLuvia de Ideas
+### ¿En qué posición nos encontramos?
+Como desarrollador de software e ingeniero informático me encuentro en la posición de brindar mayor facilidad de acceso a la información utilizando las herramientas de software disponibles.
 
+## Descripción de la persona
+### ¿Quién tiene el problema?
+Según el estudio los niños de 0 a 5 años representan el principal grupo afectado por la anemia en el Perú y el mundo. En este rango es a los niños de 3 a 5 años que se proyecta podrían hacer uso de herramientas de tecnologías de información.
+### ¿Cuáles son los dolores del cliente a ser resueltos?
+* Falta de accesibilidad de información
+* Seguimiento de la anemia
+* Información de alimentación saludable
+
+### ¿Qué beneficios busca el cliente?
+Mejorar su estado anémico
+
+¿Cuáles son las necesidades futuras del cliente?
+Un plan de alimentación y seguimiento anémico personalizado.
 ## Referencias
 
 [1] [HealthyChildren](https://www.healthychildren.org/Spanish/health-issues/conditions/chronic/Paginas/anemia-and-your-child.aspx#:~:text=La%20anemia%20es%20una%20enfermedad,sienta%20irritable%2C%20cansado%20o%20d%C3%A9bil.)
