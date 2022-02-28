@@ -46,8 +46,14 @@ Según el estudio los niños de 0 a 5 años representan el principal grupo afect
 ### ¿Qué beneficios busca el cliente?
 Mejorar su estado anémico
 
-¿Cuáles son las necesidades futuras del cliente?
+### ¿Cuáles son las necesidades futuras del cliente?
 Un plan de alimentación y seguimiento anémico personalizado.
+
+## Elementos Críticos
+### ¿Qué experiencias y funciones son importantes para el cliente?
+Obtener información de importancia por una entidad de confianza sobre la anemia.
+### ¿Cuáles debería ser parte de una solución potencial futura?
+Un plan de alimentación y seguimiento anémico personalizado por medio de un registro de usuario basado en su diagnostico nutricional. 
 ## Referencias
 
 [1] [HealthyChildren](https://www.healthychildren.org/Spanish/health-issues/conditions/chronic/Paginas/anemia-and-your-child.aspx#:~:text=La%20anemia%20es%20una%20enfermedad,sienta%20irritable%2C%20cansado%20o%20d%C3%A9bil.)
