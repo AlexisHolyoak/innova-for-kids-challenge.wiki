@@ -54,6 +54,31 @@ Un plan de alimentación y seguimiento anémico personalizado.
 Obtener información de importancia por una entidad de confianza sobre la anemia.
 ### ¿Cuáles debería ser parte de una solución potencial futura?
 Un plan de alimentación y seguimiento anémico personalizado por medio de un registro de usuario basado en su diagnostico nutricional. 
+
+## Visión
+### ¿Cómo se ve el prototipo de manera objetiva?
+Un pequeño aplicativo de realidad aumentada para dispositivos móviles en el cual el niño podrá escuchar información sobre la anemia de una doctora animada, así como también interactuar por voz y hacerle consultas especificas sobre la alimentación y recibir elogios en caso el niño responda correctamente y demuestre su conocimiento de su enfermedad.
+### ¿Qué necesidades satisface?
+* Información de alimentación saludable.
+* Accesibilidad a la información.
+
+### ¿Cuáles son los beneficios para las empresas involucradas y el cliente?
+Children's Health es una empresa que se preocupa por la salud del niño y los clientes objetivos serán los padres de familia cuyos hijos poseen un diagnostico de anemia, estos a su vez utilizaran el aplicativo propuesto como herramienta complementario para el tratamiento de la enfermedad de su hijo y brindándoles una nueva experiencia tecnológica para entender su situación.
+
+## Prototipo
+### ¿Se encontrar una adecuada relación entre el problema y la solución?
+El aplicativo propuesto podrá llegar a resolver la necesidad de accesibilidad, información y seguimiento.
+### ¿La solución es factible?
+Para el tiempo en el que se realizara la hackaton la solución es totalmente factible.
+### ¿La solución será comercialmente exitosa?
+Dado que en el Perú el porcentaje de niños con Anemia es muy alta, se puede proyectar un alto interés por el aplicativo desarrollado.
+
+## Requerimientos
+### ¿Qué prototipos deberían ser considerados MVP?
+* Una doctora proyectada en realidad aumentada que te explique la anemia de manera simple.
+* La doctora responde a tus preguntas sobre la alimentación saludable para combatir la anemia.
+* La doctora te felicita en base a tu conocimiento sobre la anemia.
+
 ## Referencias
 
 [1] [HealthyChildren](https://www.healthychildren.org/Spanish/health-issues/conditions/chronic/Paginas/anemia-and-your-child.aspx#:~:text=La%20anemia%20es%20una%20enfermedad,sienta%20irritable%2C%20cansado%20o%20d%C3%A9bil.)
