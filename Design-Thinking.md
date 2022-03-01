@@ -1,88 +1,88 @@
-# Anemia en niños.
-La anemia significa que no hay suficientes glóbulos rojos en el cuerpo. Los glóbulos rojos contienen hemoglobina, una proteína de un pigmento especial que hace posible el transporte y la entrega de oxigeno a otras células del cuerpo. Las células en los músculos y órganos del niño necesitan oxigeno para sobrevivir, y una diminución en la cantidad de glóbulos rojos puede causar estrés en el organismo.
-El niño no produce el suficiente número de glóbulos rojos debido a la dieta insuficiente de hierro y otros nutrientes. 
-Los síntomas de los niños con anemia varían entre:
-Piel pálida
-Dificultad para respirar
-Mareos o desmayos
-Cansancio
-Dificultad para aprender y concentrarse 
-Comer alimentos inusuales (pica) [1]
-## Investigación
-### Situación Inicial y tendencias
-La prevalencia de anemia en menores de 5 años en el Perú alcanza el 32%. En otros países, como Australia y
-Alemania, solo aproximadamente 10% de niños y niñas de esta edad padecen anemia. En América Latina, Chile y
-Argentina se ubican alrededor del 20%, mientras que en Colombia este índice se ubica por debajo del 30%.
+# Anemia in children.
+Anemia means that there are not enough red blood cells in the body. Red blood cells contain hemoglobin, a special pigment protein that makes it possible to transport and deliver oxygen to other cells in the body. The cells in your child's muscles and organs need oxygen to survive, and a decrease in the number of red blood cells can cause stress on the body.
+The child does not produce enough red blood cells due to insufficient iron and other nutrients in the diet.
+The symptoms of children with anemia vary between:
+pale skin
+difficulty breathing
+dizziness or fainting
+Tiredness
+Difficulty learning and focusing
+Eating unusual foods (pica) [1]
+## Research
+### Initial situation and trends
+The prevalence of anemia in children under 5 years of age in Peru reaches 32%. In other countries, such as Australia and
+In Germany, only about 10% of children of this age are anemic. In Latin America, Chile and
+Argentina is around 20%, while in Colombia this index is below 30%.
 
-### ¿Cómo ha sido resuelto el problema hasta ahora?
+### How has the problem been resolved so far?
 
-* PREVENCIÓN: Suplemento de hierro con multimicronutrientes
-* Alimentos ricos en hierro de origen animal
-* Visitas de seguimiento en el hogar
-* Educación en alimentación saludable
-## Planteamiento del problema
-### ¿Cuál es el problema?
-En el Perú, la visitas de seguimiento en el hogar son muy difíciles de conseguir debido a las largas distancias y a la accesibilidad del domicilio de los niños en estas condiciones, es así que este seguimiento se pierde y los niños y padres terminan dejando de lado los alimentos ricos en hierro y su alimentación saludable. En ese sentido el problema es la falta de accesibilidad de un personal medico para informar y dar seguimiento al tratamiento de la anemia a los niños.
+* PREVENTION: Iron supplement with multimicronutrients
+* Foods rich in iron of animal origin
+* Follow-up visits at home
+* Education in healthy eating
+##Problem Statement
+### What is the problem?
+In Peru, follow-up visits at home are very difficult to achieve due to the long distances and the accessibility of the children's homes in these conditions, so this follow-up is lost and the children and parents end up leaving aside the Iron-rich foods and healthy eating. In this sense, the problem is the lack of accessibility of a personal doctor to inform and monitor the treatment of anemia in children.
 
-### ¿Cuáles son las principales necesidades del cliente?
-* Seguimiento del tratamiento de la anemia,
-* Información alimentación saludable basada en hierro.
+### What are the main needs of the client?
+* Follow-up of anemia treatment,
+*Iron-based healthy eating information.
 
-### ¿Qué lo impulsa?
-La recuperación del estado anémico del niño y una forma de apoyo de los padres para informar a su niño mediante un juego.
+### What drives it?
+The recovery of the anemic state of the child and a form of support for parents to inform their child through a game.
 
-## LLuvia de Ideas
-### ¿En qué posición nos encontramos?
-Como desarrollador de software e ingeniero informático me encuentro en la posición de brindar mayor facilidad de acceso a la información utilizando las herramientas de software disponibles.
+## Brainstorm
+### Where do we stand?
+As a software developer and computer engineer, I find myself in the position to provide greater ease of access to information using the available software tools.
 
-## Descripción de la persona
-### ¿Quién tiene el problema?
-Según el estudio los niños de 0 a 5 años representan el principal grupo afectado por la anemia en el Perú y el mundo. En este rango es a los niños de 3 a 5 años que se proyecta podrían hacer uso de herramientas de tecnologías de información.
-### ¿Cuáles son los dolores del cliente a ser resueltos?
-* Falta de accesibilidad de información
-* Seguimiento de la anemia
-* Información de alimentación saludable
+## Description of the person
+### Who has the problem?
+According to the study, children from 0 to 5 years old represent the main group affected by anemia in Peru and the world. It is projected that children between the ages of 3 and 5 could make use of information technology tools in this range.
+### What are the customer's pain points to be resolved?
+* Lack of information accessibility
+*Monitoring anemia
+* Healthy eating information
 
-### ¿Qué beneficios busca el cliente?
-Mejorar su estado anémico
+### What benefits is the customer looking for?
+Improve your anemic state
 
-### ¿Cuáles son las necesidades futuras del cliente?
-Un plan de alimentación y seguimiento anémico personalizado.
+### What are the customer's future needs?
+A personalized anemic monitoring and feeding plan.
 
-## Elementos Críticos
-### ¿Qué experiencias y funciones son importantes para el cliente?
-Obtener información de importancia por una entidad de confianza sobre la anemia.
-### ¿Cuáles debería ser parte de una solución potencial futura?
-Un plan de alimentación y seguimiento anémico personalizado por medio de un registro de usuario basado en su diagnostico nutricional. 
+## Critical Items
+### What experiences and features are important to the customer?
+Obtain important information from a trusted entity about anemia.
+### Which should be part of a possible future solution?
+A personalized anemic monitoring and feeding plan through a user record based on their nutritional diagnosis.
 
-## Visión
-### ¿Cómo se ve el prototipo de manera objetiva?
-Un pequeño aplicativo de realidad aumentada para dispositivos móviles en el cual el niño podrá escuchar información sobre la anemia de una doctora animada, así como también interactuar por voz y hacerle consultas especificas sobre la alimentación y recibir elogios en caso el niño responda correctamente y demuestre su conocimiento de su enfermedad.
-### ¿Qué necesidades satisface?
-* Información de alimentación saludable.
-* Accesibilidad a la información.
+## Vision
+### What does the prototype look like objectively?
+A small augmented reality application for mobile devices in which the child can listen to information about anemia from an animated doctor, as well as interact by voice and ask specific questions about food and receive praise if the child responds correctly and Demonstrate your knowledge of your disease.
+### What needs does it meet?
+* Healthy eating information.
+* Accessibility to information.
 
-### ¿Cuáles son los beneficios para las empresas involucradas y el cliente?
-Children's Health es una empresa que se preocupa por la salud del niño y los clientes objetivos serán los padres de familia cuyos hijos poseen un diagnostico de anemia, estos a su vez utilizaran el aplicativo propuesto como herramienta complementario para el tratamiento de la enfermedad de su hijo y brindándoles una nueva experiencia tecnológica para entender su situación.
+###What are the benefits for the companies involved and the client?
+Children's Health is a company that cares about children's health and the objectives will be parents whose children have a diagnosis of anemia, these in turn will use the proposed application as a complementary tool for the treatment of their child's disease and giving them a new technological experience to understand their situation.
 
-## Prototipo
-### ¿Se encontrar una adecuada relación entre el problema y la solución?
-El aplicativo propuesto podrá llegar a resolver la necesidad de accesibilidad, información y seguimiento.
-### ¿La solución es factible?
-Para el tiempo en el que se realizara la hackaton la solución es totalmente factible.
-### ¿La solución será comercialmente exitosa?
-Dado que en el Perú el porcentaje de niños con Anemia es muy alta, se puede proyectar un alto interés por el aplicativo desarrollado.
+## Prototype
+### Is there a suitable relationship between the problem and the solution?
+The proposed application will be able to resolve the need for accessibility, information and monitoring.
+### Is the solution feasible?
+By the time the hackathon takes place, the solution is totally feasible.
+### Will the solution be commercially successful?
+Given that in Peru the percentage of children with Anemia is very high, a high interest in the developed application can be projected.
 
-## Requerimientos
-### ¿Qué prototipos deberían ser considerados MVP?
-* Una doctora proyectada en realidad aumentada que te explique la anemia de manera simple.
+## Requirements
+### Which prototypes should be considered MVPs?
+* A doctor projected in augmented reality
 * La doctora responde a tus preguntas sobre la alimentación saludable para combatir la anemia.
 * La doctora te felicita en base a tu conocimiento sobre la anemia.
 
 ### ¿Qué funciones y experiencias deberían ser validadas primero?
 La doctora de realidad aumentada debe poderse reposicionar y mirar a la persona que sostiene el dispositivo móvil y debe poder hablar después de un activador.
 
-## Referencias
+## References
 
 [1] [HealthyChildren](https://www.healthychildren.org/Spanish/health-issues/conditions/chronic/Paginas/anemia-and-your-child.aspx#:~:text=La%20anemia%20es%20una%20enfermedad,sienta%20irritable%2C%20cansado%20o%20d%C3%A9bil.)
 
