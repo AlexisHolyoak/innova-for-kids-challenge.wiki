@@ -62,7 +62,7 @@ A small augmented reality application for mobile devices in which the child can 
 * Healthy eating information.
 * Accessibility to information.
 
-###What are the benefits for the companies involved and the client?
+### What are the benefits for the companies involved and the client?
 Children's Health is a company that cares about children's health and the objectives will be parents whose children have a diagnosis of anemia, these in turn will use the proposed application as a complementary tool for the treatment of their child's disease and giving them a new technological experience to understand their situation.
 
 ## Prototype
@@ -76,11 +76,11 @@ Given that in Peru the percentage of children with Anemia is very high, a high i
 ## Requirements
 ### Which prototypes should be considered MVPs?
 * A doctor projected in augmented reality
-* La doctora responde a tus preguntas sobre la alimentación saludable para combatir la anemia.
-* La doctora te felicita en base a tu conocimiento sobre la anemia.
+* The doctor answers your questions about healthy eating to combat anemia.
+* The doctor congratulates you based on your knowledge about anemia.
 
-### ¿Qué funciones y experiencias deberían ser validadas primero?
-La doctora de realidad aumentada debe poderse reposicionar y mirar a la persona que sostiene el dispositivo móvil y debe poder hablar después de un activador.
+### What features and experiences should be validated first?
+The augmented reality doctor must be able to reposition and look at the person holding the mobile device and must be able to speak after a trigger.
 
 ## References
 
