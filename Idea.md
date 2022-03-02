@@ -1,37 +1,38 @@
 # AnemiAR
-## ¿De que se trata la idea?
-Se plantea un aplicativo móvil que utilice realidad aumentada para proyectar a una doctora con la que el niño podrá interactuar hablando, escuchando y observando para así aprender sobre la anemia, su tratamiento y afianzar sus conocimientos sobre la misma respondiendo preguntas para estimular su retroalimentación.
-## Características de la idea
-* El presente proyecto plantea el uso de la tecnología de realidad aumentada basada en la nube denominado como WebAR.
-* El aplicativo propuesto será una aplicación móvil siguiendo con los lineamientos de la hackathon.
-* El proyecto es de alto grande de interés y se puede utilizar de herramienta de apoyo en el tratamiento de la anemia en los niños de 3 a 5 años.
-### Funcionalidades a construir
-* Doctora 3D proyectada en Realidad Aumentada a través de la cámara del dispositivo móvil.
-* Reconocimiento de voz del niño a determinadas palabras que desencadenan una respuesta verbal o acción de la Doctora al estilo de un ChatBot.
-* Sistema de reconocimiento de errores y aciertos para afianzar los conocimientos del niño sobre la anemia.
-### Funcionalidades que serian buenas tener
-* Un seguimiento personalizado de la alimentación del niño.
-* Una base de datos personalizada de alimentación del niño basado en sus alimentos permitidos y no permitidos (En el caso de un alergia, por ejemplo).
-* Reconocimiento de imágenes de alimentos saludables que ayuden a combatir la anemia.
-### Tecnologías
+## What is the idea about?
+A mobile application is proposed that uses augmented reality to project a doctor with whom the child can interact by speaking, listening and observing in order to learn about its anemia, its treatment and strengthen their knowledge about it by answering questions to stimulate their understanding of its situation.
+## Characteristics of the idea
+* This project proposes the use of cloud-based augmented reality technology called WebAR.
+* The proposed application will be a mobile application following the guidelines of the hackathon.
+* The project is of great interest and can be used as a support tool in the treatment of anemia in children aged 3 to 5 years.
+### Features to build
+* 3D doctor projected in Augmented Reality through the camera of the mobile device.
+* Voice recognition of the child to certain words that trigger a verbal response or action of the Doctor in the style of a ChatBot.
+* System of recognition of errors and successes to strengthen the child's knowledge about anemia.
+### Features that would be nice to have
+* Personalized monitoring of the child's diet.
+* A personalized database of the child's food based on their allowed and not allowed foods (in the case of an allergy, for example).
+### Technologies
 * Java Android
 * Google's ARCore
 * Amazon Sumerian
-* Amazon Web Services
-## Restricciones
-### Tiempo
-* El proyecto tiene una duración aproximada de 1 mes después de aprobada la idea.
-* Disponibilidad de 10 a 15 horas semanales.
-### Costo
-* El participante cuanta con todas las herramientas a su disposición para desarrollar el producto.
-* El aplicativo podrá ser mantenido de manera gratuita siempre y cuando no se excedan las 100 visualización mensuales.
-### Alcance
-* Se plantea que el publico objetivo sean los padres de familia o apoderados cuyas personas a su cargo estén en la edad de 3 a 5 años y hayan sido diagnosticados con Anemia debido a insuficiencia de hierro en su alimentación.
-## Problemas conocidos
-* La funcionalidad dependerá en gran medida en la claridad en la que el niño pueda articular palabras sencillas, en el caso el niño no posea la facultad de hablar no podrá utilizar todas las funcionalidades y necesitara la ayuda y guía de un adulto.
-## Links
+* Amazon WebServices
+## Restrictions
+### Time
+* The project lasts approximately 1 month after the idea is approved.
+* Availability from 10 to 15 hours per week.
+### Cost
+* The participant has all the tools at her disposal to develop the product.
+* The application can be maintained for free as long as 100 monthly views are not exceeded.
+### Scope
+* It is proposed that the target audience be parents or guardians whose dependents are between the ages of 3 and 5 and have been diagnosed with Anemia due to insufficient iron in their diet.
+## Known issues
+* The functionality will depend largely on the clarity in which the child can articulate simple words, in the case the child does not have the ability to speak, she will not be able to use all the functionalities and will need the help and guidance of an adult.
+## links
 * [Design Thinking of the project](https://github.com/AlexisHolyoak/innova-for-kids-challenge/wiki/Design-Thinking)
 * [Repository of the project](https://github.com/AlexisHolyoak/innova-for-kids-challenge)
 
-## Imagen de referencia
+## Reference image
+The following image shows the proposed doctor who is being displayed thanks to Augmented Reality through the mobile device camera in an app developed using the previous specified technologies.
+
 ![image](https://user-images.githubusercontent.com/21972563/156274984-46aa23d2-04ec-4cf0-aa3f-f1e06a7639c1.png)
