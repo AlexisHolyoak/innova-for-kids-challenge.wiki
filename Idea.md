@@ -1,6 +1,10 @@
 # AnemiAR
 ## What is the idea about?
 A mobile application is proposed that uses augmented reality to project a doctor with whom the child can interact by speaking, listening and observing in order to learn about its anemia, its treatment and strengthen their knowledge about it by answering questions to stimulate their understanding of its situation.
+## Objective
+Allow children between 3 and 5 years of age to have an application that helps them better understand their diagnosis of anemia due to nutritional iron deficiency using augmented reality technology on mobile devices.
+## Applications
+It is proposed that the application can be used by children between 3 and 5 years old whenever they want to better understand their diagnosis of anemia and the foods that will help them improve their disease and who do not have a constant real doctor, in this way they will be able to learn by playing.
 ## Characteristics of the idea
 * This project proposes the use of cloud-based augmented reality technology called WebAR.
 * The proposed application will be a mobile application following the guidelines of the hackathon.
