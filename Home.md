@@ -18,3 +18,6 @@ La prueba de concepto con realidad aumentada usando Amazon Sumerian y Android fu
 
 ## 28/02/2022
 Se completa la redacción de los elementos del Design Thinking y se procede a definir la Idea en el formato de la hackaton para poder empezar nuestra participación.
+
+01/03/2022
+Se redacta la idea en el formato solicitado, para proceder a Postular al concurso.
