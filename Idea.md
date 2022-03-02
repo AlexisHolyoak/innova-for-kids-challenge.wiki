@@ -27,5 +27,10 @@ Se plantea un aplicativo móvil que utilice realidad aumentada para proyectar a 
 ### Alcance
 * Se plantea que el publico objetivo sean los padres de familia o apoderados cuyas personas a su cargo estén en la edad de 3 a 5 años y hayan sido diagnosticados con Anemia debido a insuficiencia de hierro en su alimentación.
 ## Problemas conocidos
+* La funcionalidad dependerá en gran medida en la claridad en la que el niño pueda articular palabras sencillas, en el caso el niño no posea la facultad de hablar no podrá utilizar todas las funcionalidades y necesitara la ayuda y guía de un adulto.
+## Links
+* [Design Thinking of the project](https://github.com/AlexisHolyoak/innova-for-kids-challenge/wiki/Design-Thinking)
+* [Repository of the project](https://github.com/AlexisHolyoak/innova-for-kids-challenge)
 
-Links
+## Imagen de referencia
+![image](https://user-images.githubusercontent.com/21972563/156274984-46aa23d2-04ec-4cf0-aa3f-f1e06a7639c1.png)
