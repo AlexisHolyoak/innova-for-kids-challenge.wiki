@@ -21,6 +21,7 @@ Se plantea un aplicativo móvil que utilice realidad aumentada para proyectar a 
 ## Restricciones
 ### Tiempo
 * El proyecto tiene una duración aproximada de 1 mes después de aprobada la idea.
+* Disponibilidad de 10 a 15 horas semanales.
 ### Costo
 * El participante cuanta con todas las herramientas a su disposición para desarrollar el producto.
 * El aplicativo podrá ser mantenido de manera gratuita siempre y cuando no se excedan las 100 visualización mensuales.
