@@ -4,7 +4,7 @@ Se plantea un aplicativo móvil que utilice realidad aumentada para proyectar a 
 ## Características de la idea
 * El presente proyecto plantea el uso de la tecnología de realidad aumentada basada en la nube denominado como WebAR.
 * El aplicativo propuesto será una aplicación móvil siguiendo con los lineamientos de la hackathon.
-* El proyecto es de alto grande de interés y se puede utilizar de herramienta de apoyo en el tratamiento de la anemia en los niños.
+* El proyecto es de alto grande de interés y se puede utilizar de herramienta de apoyo en el tratamiento de la anemia en los niños de 3 a 5 años.
 ### Funcionalidades a construir
 * Doctora 3D proyectada en Realidad Aumentada a través de la cámara del dispositivo móvil.
 * Reconocimiento de voz del niño a determinadas palabras que desencadenan una respuesta verbal o acción de la Doctora al estilo de un ChatBot.
