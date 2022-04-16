@@ -24,3 +24,7 @@ Se redacta la idea en el formato solicitado, para proceder a Postular al concurs
 
 ## 02/03/2022
 Ahora la doctora se puede reposicionar en la cámara cuando el usuario presiona la pantalla y se mantiene mirando a la cámara. Se necesita mejorar la experiencia de usuario en esta parte.
+
+## 15/04/2022
+Logre ganar el segundo lugar
+![image](https://user-images.githubusercontent.com/21972563/163658223-61601d18-92d8-474d-b843-4d3cdee8e4d9.png)
