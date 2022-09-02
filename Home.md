@@ -28,3 +28,12 @@ Now the doctor can be repositioned in the camera when the user presses the scree
 ## 04/15/2022
 managed to win second place
 ![image](https://user-images.githubusercontent.com/21972563/163658223-61601d18-92d8-474d-b843-4d3cdee8e4d9.png)
+
+## 04/22/2022
+I was awarded for Children's health and start working as an augmented reality devolpment intern.
+![image](https://user-images.githubusercontent.com/21972563/188243301-d77a5426-a953-40ef-9116-5cf66a09dc10.png)
+
+## 02/09/2022
+I received a certificate from children's health for help with Gamify Parks project
+![childrens-health-certificate-alexis-peralta_page-0001](https://user-images.githubusercontent.com/21972563/188243351-c817f77b-4e2c-49cc-8892-be7b4bb6f4f7.jpg)
+
