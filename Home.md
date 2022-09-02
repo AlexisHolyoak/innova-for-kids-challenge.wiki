@@ -1,30 +1,30 @@
 Welcome to the innova-for-kids-challenge wiki!
 
-# Cronología del proyecto.
+# Project timeline.
 
-## 25/02/2022
-Se encontró que la tecnología si bien ha estado avanzando en el desarrollo de realidad virtual multiplataforma, esta aun no esta disponible para ser puesta a prueba e intentar usarla en el tiempo que se tiene previsto para la hackaton puede incurrir en un riesgo al probar las funcionalidad.
-Uno de los principales impedimentos que se encontró fue que el componente WebView de Android no soporta XR.
-Otra de las dificultades, fue la integración de las herramientas, AWS Amplify y Babylon.js esta aun en su fase inicial de integración de hecho la noticia fue lanzada en Febrero 21, 2022. Por otro lado Babylon js aun se encuentra en su etapa alfa para su propuesta multiplataforma denominada [Babylon Native](https://github.com/BabylonJS/BabylonNative), que va de la mano del paquete [Babylon React Native](https://www.babylonjs.com/reactnative/)
-Aun así, se ha visualizado una posible arquitectura futura, que en mi opinión será lo que se utilice para el desarrollo de realidad virtual webVR multiplataforma.
+## 02/25/2022
+It was found that the technology, although it has been advancing in the development of multiplatform virtual reality, is not yet available to be tested and trying to use it in the time scheduled for the hackathon may incur a risk when testing the functionality. .
+One of the main impediments encountered was that the Android WebView component does not support XR.
+Another difficulty was the integration of the tools, AWS Amplify and Babylon.js is still in its initial integration phase, in fact the news was released on February 21, 2022. On the other hand Babylon js is still in its alpha stage for its cross-platform proposal called [Babylon Native](https://github.com/BabylonJS/BabylonNative), which goes hand in hand with the package [Babylon React Native](https://www.babylonjs.com/reactnative/)
+Even so, a possible future architecture has been envisioned, which in my opinion will be what will be used for cross-platform webVR virtual reality development.
 
 ![image](https://user-images.githubusercontent.com/21972563/155755036-ab133a67-8197-458e-91cc-d49012ae94b9.png)
 
-Debido a lo recalcado se ha propuesto utilizar Realidad Aumentada en ves de Realidad Virtual. Esto no solo permitirá facilitar el desarrollo, sino que también incrementara el alcance ya que el publico objetivo solo necesitara un celular y no el complemento de lentes de realidad virtual. Haciendolo más sano.
+Due to the above, it has been proposed to use Augmented Reality instead of Virtual Reality. This will not only facilitate development, but will also increase the scope since the target audience will only need a cell phone and not the complement of virtual reality glasses. Making it healthier.
 
-Se utilizara el [proyecto base](https://github.com/aws-samples/amazon-sumerian-arkit-starter-app) y la guia de creación de realidad aumentada con sumerian y android, en donde se encuentra tiene los siguientes [dispositivos compatibles](https://developers.google.com/ar/devices).
+The [base project](https://github.com/aws-samples/amazon-sumerian-arkit-starter-app) and the augmented reality creation guide with sumerian and android will be used, where it has the following [supported devices](https://developers.google.com/ar/devices).
 
-La prueba de concepto con realidad aumentada usando Amazon Sumerian y Android fue un exito. El aplicativo de prueba permite funcionalidades como habla y gestos, modelos personalizados, interacción de usuario y mensajes, asi como tambien animación. en tal sentido se procede a actualizar las tecnologías planteadas para poder proporcionar realidad aumentada en vez de realidad virtual.
+The proof of concept with augmented reality using Amazon Sumerian and Android was a success. The test application allows features such as speech and gestures, custom models, user interaction and messages, as well as animation. In this sense, the proposed technologies are updated to be able to provide augmented reality instead of virtual reality.
 
-## 28/02/2022
-Se completa la redacción de los elementos del Design Thinking y se procede a definir la Idea en el formato de la hackaton para poder empezar nuestra participación.
+## 02/28/2022
+The drafting of the Design Thinking elements is completed and the Idea is defined in the hackathon format in order to start our participation.
 
-## 01/03/2022
-Se redacta la idea en el formato solicitado, para proceder a Postular al concurso.
+## 03/01/2022
+The idea is written in the requested format, to proceed to apply for the contest.
 
-## 02/03/2022
-Ahora la doctora se puede reposicionar en la cámara cuando el usuario presiona la pantalla y se mantiene mirando a la cámara. Se necesita mejorar la experiencia de usuario en esta parte.
+## 03/02/2022
+Now the doctor can be repositioned in the camera when the user presses the screen and keeps looking at the camera. The user experience needs to be improved in this part.
 
-## 15/04/2022
-Logre ganar el segundo lugar
+## 04/15/2022
+managed to win second place
 ![image](https://user-images.githubusercontent.com/21972563/163658223-61601d18-92d8-474d-b843-4d3cdee8e4d9.png)
